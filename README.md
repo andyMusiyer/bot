@@ -126,7 +126,7 @@ Explique les choix stratégiques, fournis le code complet prêt à coller dans C
 Je vais maintenant te fournir l'énoncé complet du jeu ainsi que mon code actuel. Attends de les recevoir avant de commencer l'implémentation.
 
 le code de base fourni par codingame : 
-
+________________________________________________________________________________________________________________
 use std::io;
 
 macro_rules! parse_input {
@@ -137,6 +137,9 @@ macro_rules! parse_input {
  * Auto-generated code below aims at helping you parse
  * the standard input according to the problem statement.
  **/
+
+
+   
 
 
 fn main() {
@@ -152,7 +155,6 @@ fn main() {
         let planet_a = parse_input!(inputs[0], i32);
         let planet_b = parse_input!(inputs[1], i32);
     }
-
     // game loop
     
     loop {
@@ -178,3 +180,4 @@ fn main() {
         println!("NONE");
     }
 }
+_________________________________________________________________________________
