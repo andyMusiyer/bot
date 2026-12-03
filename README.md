@@ -137,6 +137,8 @@ macro_rules! parse_input {
  * Auto-generated code below aims at helping you parse
  * the standard input according to the problem statement.
  **/
+
+
 fn main() {
     let mut input_line = String::new();
     io::stdin().read_line(&mut input_line).unwrap();
@@ -152,6 +154,7 @@ fn main() {
     }
 
     // game loop
+    
     loop {
         for i in 0..planet_count as usize {
             let mut input_line = String::new();
