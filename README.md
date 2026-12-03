@@ -181,3 +181,55 @@ fn main() {
     }
 }
 _________________________________________________________________________________
+
+
+**LES STRATEGIES SONT LES SUIVANTES**
+
+fais tout ça :
+
+- Privilégier les planètes qui donnent accès à beaucoup d'autres planètes.
+- Étendre rapidement ton territoire.
+- Éviter de rester bloqué dans une petite zone.
+
+
+
+## **2. Conquête des planètes stratégiques**
+
+- Privilégier les planètes ayant beaucoup de voisines.
+- Contrôler les intersections importantes du graphe.
+- Bloquer les chemins d'expansion adverses.
+
+## **3. Attaque concentrée**
+
+- Regrouper plusieurs unités sur une même planète.
+- Chercher à obtenir une majorité nette.
+- Éviter de disperser inutilement les unités.
+
+## **4. Défense préventive**
+
+- Repérer les planètes exposées.
+- Renforcer celles qui risquent de perdre leur majorité.
+- Éviter de laisser une frontière sans protection.
+
+## **5. Encerclement**
+
+- Prendre le contrôle des planètes autour d'une zone ennemie.
+- Réduire les possibilités d'expansion de l'adversaire.
+- Créer une pression sur plusieurs côtés.
+
+## **6. Propagation intelligente**
+
+- Choisir une planète ayant plusieurs voisines intéressantes.
+- Éviter de sacrifier 5 unités pour des positions peu utiles.
+- Comparer la propagation avec une affectation directe de ces unités.
+
+## **7. Exploitation de l'attrition**
+
+- Favoriser les positions où tes voisins contrôlés sont plus nombreux que ceux de l'adversaire.
+- Utiliser la perte automatique d'unités pour affaiblir progressivement ses positions.
+
+## **8. Stratégie de fin de partie**
+
+- Au début : expansion.
+- Au milieu : consolidation et attaques.
+- À la fin : protéger les planètes déjà conquises et chercher les conquêtes décisives.
